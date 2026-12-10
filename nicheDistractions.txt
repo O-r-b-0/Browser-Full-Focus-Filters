@@ -1,0 +1,29 @@
+!niche distraction list
+
+!Facebook
+www.facebook.com##.x193iq5w.xvue9z.x17zi3g0.x1ceravr.x1v0nzow
+www.facebook.com##.xuk3077.x78zum5.x1iyjqo2.xl56j7k.xe11lzi.x1vy8oqc.x88anuq
+
+!Reddit
+
+!Google Messages
+messages.google.com##.information-banner
+
+!instagram
+www.instagram.com##.x1dr59a3.x13vifvy.x7vhb2i.x6bx242
+
+!Youtube
+www.youtube.com##div.style-scope.tp-yt-app-drawer:nth-of-type(2)
+www.youtube.com##.branding-img.iv-click-target
+
+!home
+www.youtube.com##.style-scope.ytd-browse.grid.grid-disabled > div.style-scope.ytd-two-column-browse-results-renderer > .style-scope.ytd-two-column-browse-results-renderer > div.style-scope.ytd-rich-grid-renderer
+m.youtube.com##.related-items-container > .scwnr-content.single-column-watch-next-modern-panels
+
+!both the right bar, first is all, second is recommended only
+www.youtube.com###secondary
+!www.youtube.com##div.style-scope.ytd-watch-next-secondary-results-renderer:nth-of-type(2) > .style-scope.ytd-watch-next-secondary-results-renderer > div.style-scope.ytd-item-section-renderer:nth-of-type(3)
+
+
+
+www.reddit.com###left-sidebar-container > faceplate-tracker:nth-of-type(1)
