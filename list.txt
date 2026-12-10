@@ -1,6 +1,6 @@
 ! Title: Filters Social Media Sites
 ! Description: Blocks social media for when you want to focus on studying
-! Homepage: https://github.com/O-r-b-0/Browser-Full-Focus-Filters
+! Homepage: https://github.com/O-r-b-0/Browser-Full-Focus-Filters/edit/main/list.txt
 
 ||aliexpress.com^
 ||youtube.com^
