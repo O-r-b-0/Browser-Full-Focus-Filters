@@ -5,6 +5,7 @@ www.facebook.com##.x193iq5w.xvue9z.x17zi3g0.x1ceravr.x1v0nzow
 www.facebook.com##.xuk3077.x78zum5.x1iyjqo2.xl56j7k.xe11lzi.x1vy8oqc.x88anuq
 
 !Reddit
+www.reddit.com###left-sidebar-container > faceplate-tracker:nth-of-type(1)
 
 !Google Messages
 messages.google.com##.information-banner
@@ -23,7 +24,3 @@ m.youtube.com##.related-items-container > .scwnr-content.single-column-watch-nex
 !both the right bar, first is all, second is recommended only
 www.youtube.com###secondary
 !www.youtube.com##div.style-scope.ytd-watch-next-secondary-results-renderer:nth-of-type(2) > .style-scope.ytd-watch-next-secondary-results-renderer > div.style-scope.ytd-item-section-renderer:nth-of-type(3)
-
-
-
-www.reddit.com###left-sidebar-container > faceplate-tracker:nth-of-type(1)
