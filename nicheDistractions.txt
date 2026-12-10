@@ -1,4 +1,6 @@
-!niche distraction list
+! Title: Niche distractions
+! Description: Removes unnecessary items (recs, sidebars, etc)
+! Homepage: https://github.com/O-r-b-0/Browser-Full-Focus-Filters/edit/main/nicheDistractions.txt
 
 !Facebook
 www.facebook.com##.x193iq5w.xvue9z.x17zi3g0.x1ceravr.x1v0nzow
