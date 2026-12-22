@@ -1,3 +1,7 @@
+! Title: mobile filters
+! Description: Blocks mobile annpyances
+! Homepage: https://github.com/O-r-b-0/Browser-Full-Focus-Filters/edit/main/mobileList.txt
+
 
 
 www.youtube.com##div.style-scope.ytd-watch-next-secondary-results-renderer:nth-of-type(2) > .style-scope.ytd-watch-next-secondary-results-renderer > div.style-scope.ytd-item-section-renderer:nth-of-type(3) 
