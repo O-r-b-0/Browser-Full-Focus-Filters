@@ -6,3 +6,6 @@ distractingSites.txt - just blocks sites
 nicheDistractions.text - random annoyances
 
 mobileList.txt - random annoyances
+
+
+Usage: add github raw file link to adblocker
